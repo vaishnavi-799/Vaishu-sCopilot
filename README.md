@@ -1,7 +1,7 @@
 # Vaishu's Copilot — AI Career Assistant
 
 An AI-powered career copilot for students: structured onboarding profiles, resume parsing (PDF/DOCX), a Gemini-backed career chat, AI-generated skill assessments with verified-skill tracking, learning plans, a progress dashboard with skill-gap analysis, and optional job recommendations via the Adzuna API.
-
+**Live Demo** — [https://vaishu-scopilot.onrender.com/](https://vaishu-scopilot.onrender.com/)
 ## Project Overview
 
 Students often don't know which skills they're actually missing for a target role. Vaishu's Copilot solves this by combining a structured student profile (education, skills, career goals) with AI-generated quizzes. Passing a quiz (≥ `PASSING_SCORE_PERCENTAGE`, default 70%) marks a skill as **verified**; the dashboard then aggregates all attempts into topic-level proficiency, compares them against the target role's required skills, and recommends a concrete next action.
@@ -218,6 +218,6 @@ Configured for **Render** via `render.yaml`:
 - Additional job providers beyond Adzuna
 - CI pipeline running the unittest suite on every push
 
-## Author
 
-**Vaishnavi** — [github.com/vaishnavi-799](https://github.com/vaishnavi-799)
+
+
